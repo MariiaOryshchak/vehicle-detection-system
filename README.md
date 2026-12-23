@@ -255,8 +255,7 @@ classDiagram
 
 ## 11. Запуск
 
-1. Відкрити `Dyplom_v5.ipynb` у Google Colab і ввімкнути GPU.
-2. Додати свій ключ Roboflow у Colab Secrets під назвою `ROBOFLOW_API_KEY`.
+1. Відкрити `vehicle-detection-system_Dyplom.ipynb` у Google Colab і ввімкнути GPU.2. Додати свій ключ Roboflow у Colab Secrets під назвою `ROBOFLOW_API_KEY`.
 3. Виконати розділи 1–3, щоб навчити моделі, потім розділ 4, щоб отримати `best.onnx`.
 4. Виконати розділ 10 і відкрити посилання на вебінтерфейс.
 
